@@ -1,4 +1,4 @@
-# System Design para Dados
+# System Design para Dados - resumo
 
 ## 0. Antes de tudo: regra de negócio
 
@@ -230,3 +230,25 @@ Note que a resposta não é "eu uso Spark". É uma cadeia de decisões, cada uma
 - **Sênior:** sabe perguntar os requisitos certos **antes** de decidir, e sabe dizer "não sei ainda, preciso entender melhor o SLA" em vez de já sair desenhando.
 
 A diferença não está no vocabulário técnico. Está em começar pela pergunta certa.
+
+
+## Referências
+1.[Designing Data-Intensive Applications](https://www.amazon.com.br/Projetando-Aplica%C3%A7%C3%B5es-com-Intensivo-Dados/dp/6583913062/ref=sr_1_1?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=JR3VP83QKD53&dib=eyJ2IjoiMSJ9.ZIZxiBPdH82r7dMq_d1MW_qOsHlvDVCKHtK2wdtoFDIisXIbdQhQKX0PHRmNls_zDDBcBHJqwd5MMkJGvVkg3VvIRF6YgWCui7Mppq2yEIz1pfQez8JpCzyAvHEq68wfUWtE6L6kM8t_l1KZWlimnEoMdocMISjcm_99whXvrP-bhnPoI8AXIbap2xujzrIH-cnHoB5Uy5dmo3Mt8Ezkl7wIejvEy5tKAUDweC6kgq0.O7veh7DQw_bSglmKSaqzVUP40hHTlEEHATw1gkY0lfY&dib_tag=se&keywords=Martin+Kleppmann&qid=1788340140&s=books&sprefix=martin+kleppmann%2Cstripbooks%2C202&sr=1-1&ufe=app_do%3Aamzn1.fos.45d70dca-64c9-4dda-a33f-ade433aacd08) -
+Martin Kleppmann
+O livro mais citado da área. Não é sobre ferramentas específicas, é sobre os princípios por trás delas: 
+replicação, particionamento, consistência, transações distribuídas, processamento batch vs. streaming. 
+Depois de ler esse livro, Kafka, Spark e bancos distribuídos deixam de parecer 
+"caixas mágicas" - você entende o porquê de cada decisão de design. É denso, mas é a referência mais 
+recomendada por listas de 2026.
+
+2.[Azure- Designe de arquitetura overview](https://learn.microsoft.com/pt-br/azure/architecture/guide/?wt.mc_id=studentamb_625645)
+
+3.[Introduction to Modern System Design](https://www.educative.io/courses/grokking-the-system-design-interview/introduction-to-modern-system-design?openHLOPage=true)
+
+<div align="center">
+
+<img width="100" height="100" alt="Image" src="https://github.com/user-attachments/assets/d5519dd7-15d3-4a08-86e3-775a9d3d7059" />
+
+**Se gostou, deixa uma ⭐**
+
+</div>
