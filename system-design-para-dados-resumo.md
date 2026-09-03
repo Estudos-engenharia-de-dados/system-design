@@ -245,6 +245,8 @@ recomendada por listas de 2026.
 
 3.[Introduction to Modern System Design](https://www.educative.io/courses/grokking-the-system-design-interview/introduction-to-modern-system-design?openHLOPage=true)
 
+4.[Fundamentos de engenharia de dados - Joe Reis](https://www.amazon.com.br/Fundamentos-Engenharia-Dados-Construa-Sistemas/dp/8575228765/ref=sr_1_2?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=ETWOU7N0MI74&dib=eyJ2IjoiMSJ9.986JInI3Y9NxxTaCKR0r2vqm90mwW3896W2AxAUmpGI.qmoFO9gDZAmgJhfDhs_PBJne9c1oQ5h-w5_fkuqjuq0&dib_tag=se&keywords=Fundamentos+de+engenharia+de+dados+-+Joe+Reis&qid=1788436192&s=books&sprefix=fundamentos+de+engenharia+de+dados+-+joe+reis%2Cstripbooks%2C203&sr=1-2&ufe=app_do%3Aamzn1.fos.45d70dca-64c9-4dda-a33f-ade433aacd08)
+
 <div align="center">
 
 <img width="100" height="100" alt="Image" src="https://github.com/user-attachments/assets/d5519dd7-15d3-4a08-86e3-775a9d3d7059" />
