@@ -424,6 +424,7 @@ uma conversa de design colaborativa, não um teste de memorização de ferrament
 
 
 ## Referências
+
 1.[Designing Data-Intensive Applications](https://www.amazon.com.br/Projetando-Aplica%C3%A7%C3%B5es-com-Intensivo-Dados/dp/6583913062/ref=sr_1_1?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=JR3VP83QKD53&dib=eyJ2IjoiMSJ9.ZIZxiBPdH82r7dMq_d1MW_qOsHlvDVCKHtK2wdtoFDIisXIbdQhQKX0PHRmNls_zDDBcBHJqwd5MMkJGvVkg3VvIRF6YgWCui7Mppq2yEIz1pfQez8JpCzyAvHEq68wfUWtE6L6kM8t_l1KZWlimnEoMdocMISjcm_99whXvrP-bhnPoI8AXIbap2xujzrIH-cnHoB5Uy5dmo3Mt8Ezkl7wIejvEy5tKAUDweC6kgq0.O7veh7DQw_bSglmKSaqzVUP40hHTlEEHATw1gkY0lfY&dib_tag=se&keywords=Martin+Kleppmann&qid=1788340140&s=books&sprefix=martin+kleppmann%2Cstripbooks%2C202&sr=1-1&ufe=app_do%3Aamzn1.fos.45d70dca-64c9-4dda-a33f-ade433aacd08) -
 Martin Kleppmann
 O livro mais citado da área. Não é sobre ferramentas específicas, é sobre os princípios por trás delas: 
@@ -435,6 +436,9 @@ recomendada por listas de 2026.
 2.[Azure- Designe de arquitetura overview](https://learn.microsoft.com/pt-br/azure/architecture/guide/?wt.mc_id=studentamb_625645)
 
 3.[Introduction to Modern System Design](https://www.educative.io/courses/grokking-the-system-design-interview/introduction-to-modern-system-design?openHLOPage=true)
+
+4.[Fundamentos de engenharia de dados - Joe Reis](https://www.amazon.com.br/Fundamentos-Engenharia-Dados-Construa-Sistemas/dp/8575228765/ref=sr_1_2?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=ETWOU7N0MI74&dib=eyJ2IjoiMSJ9.986JInI3Y9NxxTaCKR0r2vqm90mwW3896W2AxAUmpGI.qmoFO9gDZAmgJhfDhs_PBJne9c1oQ5h-w5_fkuqjuq0&dib_tag=se&keywords=Fundamentos+de+engenharia+de+dados+-+Joe+Reis&qid=1788436192&s=books&sprefix=fundamentos+de+engenharia+de+dados+-+joe+reis%2Cstripbooks%2C203&sr=1-2&ufe=app_do%3Aamzn1.fos.45d70dca-64c9-4dda-a33f-ade433aacd08)
+
 
 <div align="center">
 
